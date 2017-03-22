@@ -30,7 +30,9 @@
 <thead>
 <tr>
 <th></th>
-<th width="64">![Safari](http://i66.tinypic.com/2db3ypv.png)</th>
+<th width="64">
+![Safari](http://i66.tinypic.com/2db3ypv.png)
+</th>
 <th width="64">![Chrome](http://i65.tinypic.com/5v0ff6.png)</th>
 <th width="64">![Opera](http://i64.tinypic.com/1z4y452.png)</th>
 <th width="64">![Firefox](http://i68.tinypic.com/2cgorw3.png)</th>
