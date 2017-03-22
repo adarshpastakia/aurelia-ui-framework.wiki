@@ -28,6 +28,8 @@
 
 
 |---|![Safari](http://i66.tinypic.com/2db3ypv.png)|![Chrome](http://i65.tinypic.com/5v0ff6.png)|![Opera](http://i64.tinypic.com/1z4y452.png)|![Firefox](http://i68.tinypic.com/2cgorw3.png)|![Edge](http://i65.tinypic.com/ebcupt.png)|
+
+||Safari|Chrome|Opera|Firefox|Edge|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 |**Core Elements**|
 |Font Glyphs|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|
