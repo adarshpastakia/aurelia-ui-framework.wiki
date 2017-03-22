@@ -40,8 +40,8 @@
 
 ##### API Classes
 
-* [UIApplication](api/UIApplication)
-* [UIHttpService](api/UIHttpService)
-* [UIEvent](api/UIEvent)
+* [UIApplication](UIApplication)
+* [UIHttpService](UIHttpService)
+* [UIEvent](UIEvent)
 * UIFormat
 * UIModel
