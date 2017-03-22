@@ -23,11 +23,13 @@
 |![Working](http://i63.tinypic.com/5v5c7c.png)|![Untested](http://i67.tinypic.com/k2kix.png)|![Error](http://i67.tinypic.com/wo6c7.png)|
 
 
+---
 
 
-| --- | ![Safari](http://i66.tinypic.com/2db3ypv.png) | ![Chrome](http://i65.tinypic.com/5v0ff6.png) | ![Opera](http://i64.tinypic.com/1z4y452.png) | ![Firefox](http://i68.tinypic.com/2cgorw3.png) | ![Edge](http://i65.tinypic.com/ebcupt.png) |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Core Elements** |
+
+|---|![Safari](http://i66.tinypic.com/2db3ypv.png)|![Chrome](http://i65.tinypic.com/5v0ff6.png)|![Opera](http://i64.tinypic.com/1z4y452.png)|![Firefox](http://i68.tinypic.com/2cgorw3.png)|![Edge](http://i65.tinypic.com/ebcupt.png)|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+|**Core Elements**|
 |Font Glyphs|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|
 |Responsive Grid|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|
 |Viewport|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|![Working](http://i63.tinypic.com/5v5c7c.png)|
