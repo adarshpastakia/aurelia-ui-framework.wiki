@@ -25,6 +25,21 @@ typing i lodash -S
 * Copy skeleton files into [project_folder]
 * Update `aurelia_project/aurelia.json`
 
+  Update the `transpiler`
+  ```
+  "transpiler": {
+    "id": "typescript",
+    "displayName": "TypeScript",
+    "fileExtension": ".ts",
+    "dtsSource": [
+      "./typings/**/*.d.ts",
+      "./custom_typings/**/*.d.ts",
+      "./node_modules/aurelia-ui-framework/dist/typings/**/*.d.ts"
+    ],
+    "source": "src/**/*.ts"
+  },
+  ```
+
   Append the following to `vendor-bundle.js`
   * prepend: `"node_modules/whatwg-fetch/fetch.js"`
   * dependencies
