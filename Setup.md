@@ -21,7 +21,7 @@ npm i gulp-compass gulp-plumber del -SD
 
 npm i typings -g
 typings i dt~moment dt~numeraljs -S -G
-typing i lodash -S
+typings i lodash -S
 ```
 
 * Copy skeleton files into [project_folder]
