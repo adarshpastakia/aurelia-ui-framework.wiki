@@ -26,7 +26,7 @@ typing i lodash -S
 * Update `aurelia_project/aurelia.json`
 
   Update the `transpiler`
-  ```
+  ```json
   "transpiler": {
     "id": "typescript",
     "displayName": "TypeScript",
@@ -43,15 +43,11 @@ typing i lodash -S
   Append the following to `vendor-bundle.js`
   * prepend: `"node_modules/whatwg-fetch/fetch.js"`
   * dependencies
-  ```
+  ```json
   "lodash",
   "moment",
   "numeral",
   "aurelia-fetch-client",
-  {
-    "name": "text",
-    "path": "../scripts/text"
-  },
   {
     "name": "kramed",
     "path": "../node_modules/kramed/lib",
