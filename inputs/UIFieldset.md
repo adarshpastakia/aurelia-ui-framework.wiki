@@ -1,6 +1,6 @@
 ###### Usage
 
-* With Label
+* ##### With Label
   ```html
   <ui-fieldset legend="Input Set">
     <ui-input-group> ... </ui-input-group>
@@ -9,7 +9,7 @@
   ```
 
 
-* Collapsable with Checkbox
+* ##### Collapsable with Checkbox
   ```html
   <ui-fieldset legend="Input Set" enabled.bind="hasInputSet">
     <ui-input-group> ... </ui-input-group>
