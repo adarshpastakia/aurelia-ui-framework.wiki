@@ -1,7 +1,3 @@
-# Responsive Layout
----
-
-
 ###### Usage
 
 ```html
