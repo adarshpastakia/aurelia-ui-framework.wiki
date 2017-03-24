@@ -1,6 +1,3 @@
-# UIFieldset
----
-
 ###### Usage
 
 * With Label

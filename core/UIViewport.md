@@ -1,6 +1,3 @@
-# UIViewport
----
-
 ###### Usage
 
 ```html

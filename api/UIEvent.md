@@ -1,6 +1,3 @@
-# UIEvent
----
-
 ###### Usage
 
 ```ts

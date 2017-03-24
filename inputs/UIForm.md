@@ -1,6 +1,3 @@
-# UIForm
----
-
 ###### Usage
 
 ```html

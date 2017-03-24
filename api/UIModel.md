@@ -1,6 +1,3 @@
-# UIModel
----
-
 ###### Static Methods
 
 * `serialize(Object)`: Return simple JSON object, child properties with Arrays will be converted to comma separated strings
@@ -53,7 +50,7 @@ export class MyModel extends UIModel {
 
 export class MyView {
   model;
-  
+
   constructor() {
     this.model = new MyModel();
   }

@@ -1,6 +1,3 @@
-# UIApplication
----
-
 ###### Usage
 
 ```ts

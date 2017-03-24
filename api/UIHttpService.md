@@ -1,6 +1,3 @@
-# UIHttpService
----
-
 ###### Usage
 
 ```ts
