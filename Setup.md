@@ -22,7 +22,6 @@ typings i dt~moment dt~numeraljs -S -G
 typing i lodash -S
 ```
 
-* Copy skeleton files into [project_folder]
 * Update `aurelia_project/aurelia.json`
 
   Update the `transpiler`
