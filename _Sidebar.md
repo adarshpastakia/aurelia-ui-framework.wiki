@@ -9,7 +9,7 @@
 
 * [UIViewport](UIViewport)
 * [UIPage](UIPage)
-* [Responsive Grid](Responsive_Grid)
+* [Responsive Grid](Responsive-Grid)
 
 ##### Input Elements
 
