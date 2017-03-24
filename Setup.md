@@ -19,7 +19,7 @@ au new --here
 npm i aurelia-ui-framework -S
 npm i gulp-compass gulp-plumber del -SD
 
-npm i typings -G
+npm i typings -g
 typings i dt~moment dt~numeraljs -S -G
 typing i lodash -S
 ```
