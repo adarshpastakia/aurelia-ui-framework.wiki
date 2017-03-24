@@ -5,7 +5,7 @@
 
 * Install aurelia-cli
 
-  `sudo npm i aurelia-cli -g`
+  `sudo npm i gulp-cli aurelia-cli -g`
 
 ---
 
@@ -70,7 +70,7 @@ typings i lodash -S
     "path": "../node_modules/aurelia-ui-framework/dist",
     "main": "aurelia-ui-framework",
     "resources": [
-      "elements/core/framework.html"
+      "ui-glyphs.html"
     ]
   }
   ```
