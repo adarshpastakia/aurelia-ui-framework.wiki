@@ -22,6 +22,10 @@ typings i dt~moment dt~numeraljs -S -G
 typing i lodash -S
 ```
 
+* Copy skeleton files into [project_folder]
+
+  Download the [skeleton archive](https://www.dropbox.com/s/43akj7ec8sq3mff/aui-skelton.zip?dl=0)
+
 * Update `aurelia_project/aurelia.json`
 
   Update the `transpiler`
