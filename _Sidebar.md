@@ -1,18 +1,15 @@
 ### [Home](Home)
 #### <a href="https://adarshpastakia.github.io/aurelia-ui-framework/" target="_blank">Examples</a>
 
-#### Setup
+#### [Getting Started](Setup)
 
 ---
 
 ##### Core Elements
 
 * [UIViewport](UIViewport)
-* UIPage
-* UISection
-* UIContent
-* UIRow
-* UIColumn
+* [UIPage](UIPage)
+* [Responsive Grid](Grid)
 
 ##### Input Elements
 
@@ -50,4 +47,4 @@
 * [UIApplication](UIApplication)
 * [UIHttpService](UIHttpService)
 * [UIEvent](UIEvent)
-* UIModel
+* [UIModel](UIModel)

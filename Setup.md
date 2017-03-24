@@ -1,0 +1,82 @@
+# Getting Started
+
+---
+
+#### Prerequisites
+
+* Install NodeJS version 4.x or above. [Download it Here](https://nodejs.org/en/)
+
+* Install aurelia-cli
+
+  `sudo npm i aurelia-cli -g`
+
+---
+
+#### Create aurelia project
+
+```shell
+au new --here
+npm i aurelia-ui-framework -S
+npm i gulp-compass gulp-plumber del -SD
+typings i dt~moment dt~numeraljs -S -G
+typing i lodash -S
+```
+
+* Copy skeleton files into [project_folder]
+* Update `aurelia_project/aurelia.json`
+
+  Append the following to `vendor-bundle.js`
+  * prepend: `"node_modules/whatwg-fetch/fetch.js"`
+  * dependencies
+  ```
+  "lodash",
+  "moment",
+  "numeral",
+  "aurelia-fetch-client",
+  {
+    "name": "text",
+    "path": "../scripts/text"
+  },
+  {
+    "name": "kramed",
+    "path": "../node_modules/kramed/lib",
+    "main": "kramed"
+  },
+  {
+    "name": "aurelia-validation",
+    "path": "../node_modules/aurelia-validation/dist/amd",
+    "main": "aurelia-validation"
+  },
+  {
+    "name": "aurelia-ui-virtualization",
+    "path": "../node_modules/aurelia-ui-virtualization/dist/amd",
+    "main": "aurelia-ui-virtualization"
+  },
+  {
+    "name": "aurelia-ui-framework",
+    "path": "../node_modules/aurelia-ui-framework/dist",
+    "main": "aurelia-ui-framework",
+    "resources": [
+      "elements/core/framework.html"
+    ]
+  }
+  ```
+
+* Add npm scripts to `package.json`
+```json
+"scripts": {
+  "start": "au run --watch",
+  "staging": "au build --env stage && gulp production",
+  "production": "au build --env prod && gulp production"
+}
+```
+
+* Run app
+```shell
+gulp sass
+npm start
+```
+
+* Building Project
+  * Production: `npm run production`
+  * Staging: `npm run staging`
