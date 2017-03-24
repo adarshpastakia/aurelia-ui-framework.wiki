@@ -1,10 +1,10 @@
 # UIPage
 ---
 
-```
-The scrolling page content element can contain one of the following
-  ui-content, ui-datagrid, ui-tab-panel
-```
+> The scrolling page content element can contain one of the following
+>
+>  ui-content, ui-datagrid, ui-tab-panel
+
 
 ###### Usage
 
