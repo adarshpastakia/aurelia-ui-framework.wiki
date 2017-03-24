@@ -23,7 +23,7 @@ typings i lodash -S
 
 * Copy skeleton files into [project_folder]
 
-  Download the [skeleton archive](https://www.dropbox.com/s/43akj7ec8sq3mff/aui-skelton.zip?dl=0)
+  Download the [skeleton archive](https://www.dropbox.com/sh/1b2ytrrk0n8wpva/AAB7qLUK5huA9ssd5wpwDtSha?dl=0)
 
 * Update `aurelia_project/aurelia.json`
 
