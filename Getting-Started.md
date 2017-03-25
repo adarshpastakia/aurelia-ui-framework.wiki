@@ -16,6 +16,8 @@ au new --here
 npm i aurelia-ui-framework -S
 npm i gulp-compass gulp-plumber del -SD
 
+npm i lodash
+
 npm i typings -g
 typings i dt~moment dt~numeraljs -S -G
 typings i lodash -S
@@ -24,6 +26,21 @@ typings i lodash -S
 * Copy skeleton files into [project_folder]
 
   Download the [skeleton archive](https://www.dropbox.com/sh/1b2ytrrk0n8wpva/AAB7qLUK5huA9ssd5wpwDtSha?dl=0)
+
+* Update `tsconfig.json`
+  ```json
+  "exclude": [
+    "node_modules/{!aurelia-ui-framework}/*",
+    "aurelia_project"
+  ],
+  "filesGlob": [
+    "./src/**/*.ts",
+    "./test/**/*.ts",
+    "./typings/index.d.ts",
+    "./custom_typings/**/*.d.ts",
+    "./node_modules/aurelia-ui-framework/dist/typings/**/*.d.ts"
+  ]
+  ```
 
 * Update `aurelia_project/aurelia.json`
 
@@ -42,35 +59,41 @@ typings i lodash -S
   },
   ```
 
-  Append the following to `vendor-bundle.js`
-  * prepend: `"node_modules/whatwg-fetch/fetch.js"`
-  * dependencies
+  Append the following to `bundles`
   ```json
-  "lodash",
-  "moment",
-  "numeral",
-  "aurelia-fetch-client",
   {
-    "name": "kramed",
-    "path": "../node_modules/kramed/lib",
-    "main": "kramed"
-  },
-  {
-    "name": "aurelia-validation",
-    "path": "../node_modules/aurelia-validation/dist/amd",
-    "main": "aurelia-validation"
-  },
-  {
-    "name": "aurelia-ui-virtualization",
-    "path": "../node_modules/aurelia-ui-virtualization/dist/amd",
-    "main": "aurelia-ui-virtualization"
-  },
-  {
-    "name": "aurelia-ui-framework",
-    "path": "../node_modules/aurelia-ui-framework/dist",
-    "main": "aurelia-ui-framework",
-    "resources": [
-      "ui-glyphs.html"
+    "name": "framework-bundle.js",
+    "prepend": [
+      "node_modules/whatwg-fetch/fetch.js"
+    ],
+    "dependencies": [
+      "lodash",
+      "moment",
+      "numeral",
+      "aurelia-fetch-client",
+      {
+        "name": "kramed",
+        "path": "../node_modules/kramed/lib",
+        "main": "kramed"
+      },
+      {
+        "name": "aurelia-validation",
+        "path": "../node_modules/aurelia-validation/dist/amd",
+        "main": "aurelia-validation"
+      },
+      {
+        "name": "aurelia-ui-virtualization",
+        "path": "../node_modules/aurelia-ui-virtualization/dist/amd",
+        "main": "aurelia-ui-virtualization"
+      },
+      {
+        "name": "aurelia-ui-framework",
+        "path": "../node_modules/aurelia-ui-framework/dist",
+        "main": "aurelia-ui-framework",
+        "resources": [
+          "ui-glyphs.html"
+        ]
+      }
     ]
   }
   ```
