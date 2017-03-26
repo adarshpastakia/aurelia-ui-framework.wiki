@@ -1,7 +1,7 @@
 ###### Usage
 
 ```html
-<ui-form submit.trigger="fn($event)" busy.bind="app.isBusy">
+<ui-form submit.trigger="fn($event)" busy.bind="isBusy">
   <ui-row>
     <ui-column fill>
       <ui-fieldset>

@@ -88,11 +88,8 @@ typings i lodash -S
       },
       {
         "name": "aurelia-ui-framework",
-        "path": "../node_modules/aurelia-ui-framework/dist",
-        "main": "aurelia-ui-framework",
-        "resources": [
-          "ui-glyphs.html"
-        ]
+        "path": "../node_modules/aurelia-ui-framework/dist/amd",
+        "main": "aurelia-ui-framework"
       }
     ]
   }
@@ -108,10 +105,10 @@ typings i lodash -S
 ```
 
 * Run app
-```shell
-gulp sass
-npm start
-```
+  ```shell
+  gulp sass
+  npm start
+  ```
 
 * Building Project
   * Production: `npm run production`
