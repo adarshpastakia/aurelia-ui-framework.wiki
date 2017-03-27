@@ -14,9 +14,15 @@ export function configure(aurelia) {
         .title('App Title')
         .subtitle('App Statement')
         .version('0.0.1')
+
+        // Key prefix for local and session storage
         .appKey('AUAPP')
+
+        // Append basic authorization header when <UIApplication>.AuthUser and <UIApplication>.AuthToken available
         .sendAuthHeader(true)
+        // Extra headers to be appended on every call
         .apiHeaders({ name: value }),
+        // Base url fetch http client
         .apiUrl('https://api.domain.com/api');
 
       if (environment.debug)
