@@ -1,4 +1,4 @@
-### [Home](Home)
+### [Home](Aurelia-UI-Framework)
 #### <a href="https://adarshpastakia.github.io/aurelia-ui-framework/" target="_blank">Examples</a>
 
 #### [Setup](Setup)
