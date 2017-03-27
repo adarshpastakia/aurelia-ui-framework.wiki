@@ -74,10 +74,9 @@ import {UIApplication, AuthInterceptor} from "aurelia-ui-framework";
 @autoinject()
 export class App {
   router: Router;
-  constants = UIConstants;
   configureRouter(config, router: Router) {
     this.router = router;
-    config.title = UIConstants.Title;
+    config.title = this.app.constants.Title;
     config.addPipelineStep('authorize', AuthInterceptor);
     config.map([]);
   }
