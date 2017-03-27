@@ -11,6 +11,12 @@ export class Example {
 
 ###### Properties
 
+* `constants:UIConstants`
+  ```html
+  <!-- my-view.html -->
+  <h1>${app.constants.Title}</h1>
+  ```
+
 * `Authenticated`
 
 * `AuthUser`: Used for sending authorization header on fetch calls
@@ -22,6 +28,10 @@ export class Example {
 
 * `login({ username, token }, initialRoute?)`
 * `logout()`
+
+
+* `navigateTo(routeName, params = {}, options?)`
+* `routeActive(route)` 
 
 
 * `toast(message | toastConfig, container?)`
