@@ -11,14 +11,19 @@ export class Example {
 
 ###### Methods
 
-* `get(api route | url):Promise<JSON>`
+* `get(api route | url, headers?):Promise<JSON>`
 
-* `text(api route | url):Promise<String>`
+* `text(api route | url, headers?):Promise<String>`
 
-* `post(api route | url, body):Promise<JSON>`
+* `post(api route | url, body, headers?):Promise<JSON>`
 
-* `put(api route | url, body):Promise<JSON>`
+* `put(api route | url, body, headers?):Promise<JSON>`
 
-* `delete(api route | url):Promise<JSON>`
+* `delete(api route | url, headers?):Promise<JSON>`
 
-* `upload(api route | url, form:FormElement):Promise<JSON>`
+* `upload(api route | url, form:FormElement, headers?):Promise<JSON>`
+
+> Optional headers parameter
+> * Object: An object of headers `{name: value}`
+> * true: Append Basic Authorization header
+> * false: No headers
