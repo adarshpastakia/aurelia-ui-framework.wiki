@@ -2,9 +2,12 @@
 #### <a href="https://adarshpastakia.github.io/aurelia-ui-framework/" target="_blank">Examples</a>
 
 #### [Setup](Setup)
-#### [Getting Started](Getting-Started)
 
 ---
+#### Getting Started
+
+* [Aurelia UI Framework](Getting-Started)
+* [Using Sass](Using-Sass)
 
 ##### Core Elements
 
