@@ -9,6 +9,8 @@
 @import "variables";
 
 // Override theme variables here
+$primary   : #582758;
+$secondary : #8F1C56;
 
 @import "framework";
 ```
