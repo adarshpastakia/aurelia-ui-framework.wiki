@@ -3,9 +3,9 @@
 
 * Install NodeJS version 4.x or above. [Download it Here](https://nodejs.org/en/)
 
-* Install aurelia-cli
+* Install aurelia-cli, gulp-cli and typings
 
-  `sudo npm i gulp-cli aurelia-cli -g`
+  `sudo npm i gulp-cli aurelia-cli typings -g`
 
 ---
 
@@ -18,7 +18,6 @@ npm i gulp-compass gulp-plumber del -SD
 
 npm i lodash
 
-npm i typings -g
 typings i dt~moment dt~numeraljs -S -G
 typings i lodash -S
 ```
