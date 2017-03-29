@@ -33,6 +33,10 @@ relative_assets = true
 line_comments = false
 ```
 
+```shell
+gulp sass
+```
+
 ### Sass Variables
 
 * ##### Theming Colors
