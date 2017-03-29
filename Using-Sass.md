@@ -72,3 +72,5 @@ gulp sass
   * `app-footer-text`
   * `page-title-bg`
   * `page-title-text`
+  * `sidebar-width`
+  * `drawer-width`
