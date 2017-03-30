@@ -3,7 +3,8 @@
 
 * ##### Simple button
   ```html
-  <ui-button theme size style glyph="ui-icon-edit" click.trigger="fn($event)">Button</ui-button>
+  <ui-button theme size style glyph="ui-icon-edit" click.trigger="fn($event)">
+    Button</ui-button>
   ```
 
   * _Themes_
@@ -49,7 +50,8 @@
 * ##### Button with dropdown form
   ```html
   <ui-button glyph="ui-icon-key" form.bind="btnForm">Login</ui-button>
-  <ui-fieldset ref="btnForm">
+  <ui-form ref="btnForm" class="ui-pad-all">
+    <ui-loader busy.bind="isSaving"></ui-loader>
     <ui-input-group>
       <ui-input-label>Username</ui-input-label>
       <ui-input width="12em"></ui-input>
@@ -61,5 +63,5 @@
     <div class="ui-text-end">
       <ui-button dark>Login</ui-button>
     </div>
-  </ui-fieldset>
+  </ui-form>
   ```

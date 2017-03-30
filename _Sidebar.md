@@ -8,6 +8,7 @@
 
 * [Aurelia UI Framework](Getting-Started)
 * [Using Sass](Using-Sass)
+* [Style Classes](Style-Classes)
 
 ##### Core Elements
 

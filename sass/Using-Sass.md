@@ -74,3 +74,5 @@ gulp sass
   * `page-title-text`
   * `sidebar-width`
   * `drawer-width`
+
+> All sass variable [see here](https://github.com/adarshpastakia/aurelia-ui-framework/blob/master/sass/_variables.scss)
