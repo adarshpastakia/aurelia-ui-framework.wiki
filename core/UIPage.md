@@ -1,5 +1,5 @@
 
-> The scrolling page content element can contain one of the following
+> The main page content element can be one of the following
 >
 >  ui-content, ui-datagrid, ui-tab-panel
 
