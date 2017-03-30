@@ -61,7 +61,7 @@
 ```html
 <ui-page page-title="" page-class="">
   <ui-section column-layout>
-    <ui-content padded> <!-- Auto height content --> </ui-content>
+    <ui-form padded> <!-- Auto height content --> </ui-form>
 
     <ui-content scroll padded> ... </ui-content>
 
