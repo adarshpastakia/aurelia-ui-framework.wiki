@@ -41,6 +41,8 @@ export class MyModel extends UIModel {
       .when(m => m.allowCalls)
       .satisfiesRule('phone')
       .on(this);
+
+    this.observe('age', e=>this.handler(e));
   }
 
   post() {
@@ -72,8 +74,8 @@ export class MyView {
   * `delete()`
 
 
-* `deserialize(JSON)`
-* `serialize():JSON`
+* `deserialize(POJO)`
+* `serialize():POJO`
 
 
 * `isDirty():boolean`
@@ -82,4 +84,5 @@ export class MyView {
 
 
 * `addObserver(UIEvent.observe(...))`: Add to observer collection which will be disposed when disposing the model
+* `observe(property, callback)`: Add an observer for a property
 * `dispose()`

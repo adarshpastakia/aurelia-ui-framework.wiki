@@ -6,13 +6,13 @@ import {UIEvent} from 'aurelia-ui-framework';
 @autoinject()
 export class Example {
   constructor() {
-    UIEvent.subscribe('myEvent', e=>this.handleEvent(e));
+    this.observer = UIEvent.subscribe('myEvent', e=>this.handleEvent(e));
 
-    this.obProperty = UIEvent.observe(this, 'myProperty')
-      .subscribe(e=>this.propertyChanged(e));
+    this.obProperty = UIEvent.observe(this, 'myProperty', e=>this.propertyChanged(e));
   }
 
   detached() {
+    this.observer.dispose();
     this.obProperty.dispose();
   }
 }
@@ -24,6 +24,6 @@ export class Example {
 
 * `subscribe(event name, handler):Subscription`
 
-* `observe(object, property name):PropertyObserver`
+* `observe(object, property name, handler):Subscription`
 
 * `queueTask(callback)`
