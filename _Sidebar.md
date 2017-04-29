@@ -18,9 +18,9 @@
 
 ##### Input Elements
 
-* [UIForm](UIForm)
-* [UIFieldset](UIFieldset)
 * [UIButton](UIButton)
+* [UIFieldset](UIFieldset)
+* [UIForm](UIForm)
 * UIInputGroup
 * UIInput
 * UITextarea
@@ -38,21 +38,21 @@
 
 ##### Components
 
-* UIMenu
-* UIPanel
+* [UIDrawer](UIDrawer)
+* [UIDropdown](UIDropdown)
+* [UIMenu](UIMenu)
+* [UIPanel](UIPanel)
+* [UISidebar](UISidebar)
+* [UIStatsbar](UIStatsbar)
+* [UIToolbar](UIToolbar)
 * UIDialog
 * UITab
 * UITree
-* UIDrawer
-* UIToolbar
-* UISidebar
-* UIStatsbar
 * UIDatagrid
-* UIDropdown
 
 ##### API Classes
 
 * [UIApplication](UIApplication)
-* [UIHttpService](UIHttpService)
 * [UIEvent](UIEvent)
+* [UIHttpService](UIHttpService)
 * [UIModel](UIModel)

@@ -74,3 +74,18 @@
   - danger
   - warning
   - success
+
+##### Responsive Helpers
+
+* Hidden below screen breakpoint
+  - `ui-hidden-xl-down`
+  - `ui-hidden-lg-down`
+  - `ui-hidden-md-down`
+  - `ui-hidden-sm-down`
+
+
+* Hidden on and above screen breakpoint
+  - `ui-hidden-xl-up`
+  - `ui-hidden-lg-up`
+  - `ui-hidden-md-up`
+  - `ui-hidden-sm-up`
