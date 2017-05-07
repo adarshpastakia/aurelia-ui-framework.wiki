@@ -6,7 +6,7 @@
 @import url( '//fonts.googleapis.com/css?family=Trirong:300italic,400italic,600italic,800italic,300,400,600,800');
 @import url( '//fonts.googleapis.com/css?family=Source+Code+Pro');
 @import url( '//fonts.googleapis.com/css?family=Lato:300,400');
-@import "variables";
+@import "colors";
 
 // Override theme variables here
 $primary   : #582758;
