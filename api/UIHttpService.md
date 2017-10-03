@@ -15,9 +15,13 @@ export class Example {
 
 * `text(api route | url, headers?):Promise<String>`
 
+* `blob(api route | url, headers?):Promise<Blob>`
+
 * `post(api route | url, body, headers?):Promise<JSON>`
 
 * `put(api route | url, body, headers?):Promise<JSON>`
+
+* `patch(api route | url, body, headers?):Promise<JSON>`
 
 * `delete(api route | url, headers?):Promise<JSON>`
 
